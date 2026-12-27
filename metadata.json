@@ -1,0 +1,6 @@
+{
+  "name": "SmartTour AI",
+  "description": "Intelligent Tourism & Event Management Platform for Uttar Pradesh with AI trip planning, multilingual multi-agent assistant, RAG knowledge hub, interactive maps, live weather, QR ticket booking, and complete Python/Streamlit architecture blueprint.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
